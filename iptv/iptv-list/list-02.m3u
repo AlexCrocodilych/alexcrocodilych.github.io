@@ -2,14 +2,52 @@
 #PLAYLIST:My-02
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
-#EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 31 (1080p)
-http://dmitry-tv.ddns.net/hls/CH_EUROSPORT1.m3u8
 
 
-#EXTINF:-1 group-title="Vivacom BG",142_Eurosport HD
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 1 HD
+http://hls.stb.md/ESPHD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NDk0NTgxNywiZXhwIjoxNzk1MDMyMjE3LCJpYXQiOjE3OTQ5NDU4MTcsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.SvXBtfUfGo1nqqI94TFzRsJiYcrDQDBxkNaWoXI6cl0
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 2 HD
+http://hls.stb.md/EUROSPORT2HD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NDk0NTgxNywiZXhwIjoxNzk1MDMyMjE3LCJpYXQiOjE3OTQ5NDU4MTcsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.SvXBtfUfGo1nqqI94TFzRsJiYcrDQDBxkNaWoXI6cl0
+
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_(1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Bulgaria
 http://213.91.179.28:8000/play/a05y
-#EXTINF:-1 group-title="Vivacom BG",143_Eurosport 2 HD
-http://213.91.179.28:8000/play/a04b
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Germany
+http://90.183.52.46:4000/play/a06v/index.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,EEurosport_1_Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Italy_(720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Portugal
+http://185.228.163.146:8000/play/a03z/index.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Romania
+http://89.44.231.73:7000/eurosport
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Russia_(1080p)
+https://s7.iptv-24.net/1439/playlist.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Spain_(576p)
+http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Turkiye_(1080p)
+https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_UK_(720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport_1_Polska_(1080p)
+http://57.128.210.196:8080/264/index.m3u8
 
 
 

@@ -2,6 +2,14 @@
 #PLAYLIST:My-02
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
+#EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 31 (1080p)
+http://dmitry-tv.ddns.net/hls/CH_EUROSPORT1.m3u8
+
+
+#EXTINF:-1 group-title="Vivacom BG",142_Eurosport HD
+http://213.91.179.28:8000/play/a05y
+#EXTINF:-1 group-title="Vivacom BG",143_Eurosport 2 HD
+http://213.91.179.28:8000/play/a04b
 
 
 

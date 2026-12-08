@@ -9,6 +9,31 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/19432/ind
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/19431/index.m3u8
 
 
+#EXTINF:0 tvg-id="ch2481" tvg-name="TR: Eurosport 1 HD" tvg-logo="https://hls.gd/images/chIcons/2481.png" tvg-rec="7", TR: Eurosport 1 HD
+#EXTGRP:3. Türkiye
+https://11.hls.gd/ch2481/mono.m3u8?token=fuadman.v2_4O8SFe5Mq7FSC0TUmmJg18LNOcKY7NseLVuUgHmmP_uonBDPtkt4pt-O1TwtuDwtfptTYLum-PQ
+#EXTINF:0 tvg-id="ch2482" tvg-name="TR: Eurosport 2 HD" tvg-logo="https://hls.gd/images/chIcons/2482.png" tvg-rec="7", TR: Eurosport 2 HD
+#EXTGRP:3. Türkiye
+https://11.hls.gd/ch2482/mono.m3u8?token=fuadman.v2_4N54BYZWjye2kU_udA6Y4me8xQ7XRtTtmn6PwHZXfULVJGcXd_vMvLCELU7gY2z3ULGos7lP43A
+
+#EXTINF:0 tvg-id="ch064" tvg-name="Eurosport 4k" tvg-logo="https://hls.gd/images/chIcons/64.png" tvg-rec="7", Eurosport 4k
+#EXTGRP:10. Sport/Спорт
+https://4.hls.gd/ch064/mono.m3u8?token=olgasergej.v2_Ur92_EzhCOPeLWWPr1TAGEmbnrEKJ7XNJpc9DBxmqK7JX9czXV8HbAiJRgClK637G1vR93suWQym
+#EXTINF:0 tvg-id="ch039" tvg-name="Eurosport 1 HD" tvg-logo="https://hls.gd/images/chIcons/39.png" tvg-rec="7", Eurosport 1 HD
+#EXTGRP:10. Sport/Спорт
+https://4.hls.gd/ch039/mono.m3u8?token=olgasergej.v2_iVNjunjH4Gvbpza5yApPq_fER2f5Vh9qdcIpKbS8c4GvXdgJbJBRER0mjaVisbAdrZK9a_rFzzBe
+#EXTINF:0 tvg-id="ch071" tvg-name="Eurosport 2 HD" tvg-logo="https://hls.gd/images/chIcons/71.png" tvg-rec="7", Eurosport 2 HD
+#EXTGRP:10. Sport/Спорт
+https://4.hls.gd/ch071/mono.m3u8?token=olgasergej.v2_MwJ9HzwHGd2AkRIgjkP9QXP04ya4dCl9-dvggR3Y3DBrDS869ASLscFnllTHCFckFWzWa87q2mLA
+
+#EXTINF:0 tvg-id="ch2496" tvg-name="IL: Eurosport 1 HD" tvg-logo="https://hls.gd/images/chIcons/2496.png" tvg-rec="7", IL: Eurosport 1 HD
+#EXTGRP:34. Israel
+https://4.hls.gd/ch2496/mono.m3u8?token=olgasergej.v2_4cmcP1bMtxHdFAJkdD0A-JpV6lAYUyrxmXwSlzbKKlC5cbwEP49ArLNjPEKIADrrHWxlqmLlWufAV0g
+#EXTINF:0 tvg-id="ch2497" tvg-name="IL: Eurosport 2 HD" tvg-logo="https://hls.gd/images/chIcons/2497.png" tvg-rec="7", IL: Eurosport 2 HD
+#EXTGRP:34. Israel
+https://4.hls.gd/ch2497/mono.m3u8?token=olgasergej.v2_hRJBpNoA9aoJU4-XYd2rCISPbUJZLTx8LuZvsuh2yahI3lCXdH5CojPY8XNocuZeQdanCmSrbBcYezg
+
+
 #EXTINF:-1 tvg-id="vip-sport-1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/vip-sport.png" group-title="Sports",ViP Sport 101 (1080p)
 http://ozaesnna.megatv.fun/iptv/QGP3QXDP95UFB4/20099/index.m3u8
 

@@ -34,6 +34,26 @@ https://4.hls.gd/ch2496/mono.m3u8?token=olgasergej.v2_4cmcP1bMtxHdFAJkdD0A-JpV6l
 https://4.hls.gd/ch2497/mono.m3u8?token=olgasergej.v2_hRJBpNoA9aoJU4-XYd2rCISPbUJZLTx8LuZvsuh2yahI3lCXdH5CojPY8XNocuZeQdanCmSrbBcYezg
 
 
+#EXTINF:-1 tvg-name="Eurosport" group-title="Спорт",Eurosport
+http://bde.seeetv.cc/play/15/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 50fps" group-title="Спорт",Eurosport 50fps
+http://bde.seeetv.cc/play/51724/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport HD" group-title="Спорт",Eurosport HD
+http://bde.seeetv.cc/play/145/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 4K" group-title="Спорт",Eurosport 4K
+http://bde.seeetv.cc/play/15001/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 2" group-title="Спорт",Eurosport 2
+http://bde.seeetv.cc/play/43/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 2 50fps" group-title="Спорт",Eurosport 2 50fps
+http://bde.seeetv.cc/play/51725/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 2 HD" group-title="Спорт",Eurosport 2 HD
+http://bde.seeetv.cc/play/361/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 3 [PL]" group-title="Спорт",Eurosport 3 [PL]
+http://bde.seeetv.cc/play/51103/29D3267779BF260/mpegts
+#EXTINF:-1 tvg-name="Eurosport 4 [PL]" group-title="Спорт",Eurosport 4 [PL]
+http://bde.seeetv.cc/play/51761/29D3267779BF260/mpegts
+
+
 #EXTINF:-1 tvg-id="vip-sport-1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/vip-sport.png" group-title="Sports",ViP Sport 101 (1080p)
 http://ozaesnna.megatv.fun/iptv/QGP3QXDP95UFB4/20099/index.m3u8
 

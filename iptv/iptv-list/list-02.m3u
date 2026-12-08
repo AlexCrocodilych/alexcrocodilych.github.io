@@ -3,15 +3,10 @@
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
 
-#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 1 HD
-http://hls.stb.md/ESPHD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NjcxNTUxMywiZXhwIjoxNzk2ODAxOTEzLCJpYXQiOjE3OTY3MTU1MTMsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.YYv4if54OZ5qfC8xURvLHBPeJI0rIRVo7fD407N3DWo
-#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 2 HD
-http://hls.stb.md/EUROSPORT2HD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NjcxNTUxMywiZXhwIjoxNzk2ODAxOTEzLCJpYXQiOjE3OTY3MTU1MTMsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.YYv4if54OZ5qfC8xURvLHBPeJI0rIRVo7fD407N3DWo
-
-#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 1 HD
-http://91.205.196.7:8000/play/a02v
-#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 2 HD
-http://91.205.196.7:8000/play/a02w
+#EXTINF:0 group-title="Спорт" tvg-id="2052" tvg-logo="http://epg.one/img2/2052.png" tvg-rec="0",Eurosport 1 UHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/19432/index.m3u8
+#EXTINF:0 group-title="Спорт" tvg-id="4313" tvg-logo="http://epg.one/img2/4313.png" tvg-rec="0",Eurosport 2 UHD
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/19431/index.m3u8
 
 
 #EXTINF:-1 tvg-id="vip-sport-1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/vip-sport.png" group-title="Sports",ViP Sport 101 (1080p)

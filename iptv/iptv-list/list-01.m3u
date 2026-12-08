@@ -69,6 +69,8 @@ http://5.188.159.128:8070/eurosport1/index.m3u8
 http://213.91.179.28:8000/play/a05y
 http://dmitry-tv.ddns.net/hls/CH_EUROSPORT1.m3u8
 http://176.113.48.221:8986/63
+http://hls.stb.md/ESPHD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NjcxNTUxMywiZXhwIjoxNzk2ODAxOTEzLCJpYXQiOjE3OTY3MTU1MTMsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.YYv4if54OZ5qfC8xURvLHBPeJI0rIRVo7fD407N3DWo
+http://91.205.196.7:8000/play/a02v
 
 
 #EXTINF:-1 tvg-id="eurosport2" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-2.png" group-title="Спортивные",Eurosport 2 - 01 (1080p)
@@ -115,6 +117,7 @@ http://line.tivi-one.net:80/play/live.php?mac=A0:BB:3E:75:52:64&stream=1031934&e
 https://s7.iptv-24.net/1452/tracks-v1a1/mono.m3u8-реклама
 http://5.188.159.128:8070/eurosport2/index.m3u8
 http://213.91.179.28:8000/play/a04b
+http://91.205.196.7:8000/play/a02w
 
 
 

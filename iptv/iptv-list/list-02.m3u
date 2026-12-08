@@ -3,14 +3,15 @@
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
 
-#EXTINF:-1 group-title="Инт-тв",Eurosport 1 HD
-http://176.113.48.221:8986/63
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 1 HD
+http://hls.stb.md/ESPHD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NjcxNTUxMywiZXhwIjoxNzk2ODAxOTEzLCJpYXQiOjE3OTY3MTU1MTMsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.YYv4if54OZ5qfC8xURvLHBPeJI0rIRVo7fD407N3DWo
+#EXTINF:-1 group-title="StarNet (VPN 🇳🇱)" ,Eurosport 2 HD
+http://hls.stb.md/EUROSPORT2HD_H264/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjEwOS4yMDEuMTUyLjE4MSIsIm5iZiI6MTc5NjcxNTUxMywiZXhwIjoxNzk2ODAxOTEzLCJpYXQiOjE3OTY3MTU1MTMsImlzcyI6InN0Yi5zdGFybmV0Lm1kIn0.YYv4if54OZ5qfC8xURvLHBPeJI0rIRVo7fD407N3DWo
 
-#EXTINF:-1 group-title="Dmitry-tv",EUROSPORT 1
-http://dmitry-tv.ddns.net/hls/CH_EUROSPORT1.m3u8
-
-#EXTINF:0 tvg-country="UN" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sport",Eurosport 1 Russia (1080p)
-https://s7.iptv-24.net/1439/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 1 HD
+http://91.205.196.7:8000/play/a02v
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 2 HD
+http://91.205.196.7:8000/play/a02w
 
 
 #EXTINF:-1 tvg-id="vip-sport-1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/vip-sport.png" group-title="Sports",ViP Sport 101 (1080p)

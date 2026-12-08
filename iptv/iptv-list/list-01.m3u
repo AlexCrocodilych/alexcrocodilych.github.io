@@ -67,7 +67,8 @@ http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
 https://s7.iptv-24.net/1439/tracks-v1a1/mono.m3u8-реклама
 http://5.188.159.128:8070/eurosport1/index.m3u8
 http://213.91.179.28:8000/play/a05y
-
+http://dmitry-tv.ddns.net/hls/CH_EUROSPORT1.m3u8
+http://176.113.48.221:8986/63
 
 
 #EXTINF:-1 tvg-id="eurosport2" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-2.png" group-title="Спортивные",Eurosport 2 - 01 (1080p)

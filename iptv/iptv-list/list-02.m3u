@@ -3,7 +3,8 @@
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
 
-
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport000
+http://201.58.189.187:6878/ace/getstream?infohash=42e959bffd0dd0f138dd03abf387b4284ece7e30&hlc=1
 
 
 #EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport00

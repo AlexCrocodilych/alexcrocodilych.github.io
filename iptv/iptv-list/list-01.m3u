@@ -20,11 +20,10 @@ http://cdntv.online/high/47eurvkpm6/38.m3u8
 # EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 22 (1080p)
 
 
-# EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 31 (1080p)
-
+#EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 31 (1080p)
+http://201.58.189.187:6878/ace/getstream?infohash=42e959bffd0dd0f138dd03abf387b4284ece7e30&hlc=1
 
 # EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 32 (1080p)
-https://11.hls.gd/ch2481/mono.m3u8?token=fuadman.v2_4O8SFe5Mq7FSC0TUmmJg18LNOcKY7NseLVuUgHmmP_uonBDPtkt4pt-O1TwtuDwtfptTYLum-PQ
 
 #EXTINF:-1 tvg-id="eurosport1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-1.png" group-title="Спортивные",Eurosport 1 - 33 (1080p)
 https://11.hls.gd/ch2481/mono.m3u8?token=fuadman.v2_4O8SFe5Mq7FSC0TUmmJg18LNOcKY7NseLVuUgHmmP_uonBDPtkt4pt-O1TwtuDwtfptTYLum-PQ
@@ -100,6 +99,7 @@ http://cdntv.online/high/47eurvkpm6/39.m3u8
 
 
 #EXTINF:-1 tvg-id="eurosport2" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-2.png" group-title="Спортивные",Eurosport 2 - 31 (1080p)
+http://201.58.189.187:6878/ace/getstream?infohash=3fee4ce1dbc079ff3f302535070d9547988a407c&hlc=1
 
 # EXTINF:-1 tvg-id="eurosport2" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/eurosport-2.png" group-title="Спортивные",Eurosport 2 - 32 (1080p)
 

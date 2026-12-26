@@ -3,9 +3,11 @@
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
 
-#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport000
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport001
 http://201.58.189.187:6878/ace/getstream?infohash=42e959bffd0dd0f138dd03abf387b4284ece7e30&hlc=1
 
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport002
+http://201.58.189.187:6878/ace/getstream?infohash=3fee4ce1dbc079ff3f302535070d9547988a407c&hlc=1
 
 #EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport00
 http://45.14.39.11:4445/Eurosport1HD/index.m3u8

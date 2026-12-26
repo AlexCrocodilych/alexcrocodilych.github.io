@@ -3,6 +3,12 @@
 #EXTIMG:https://alexcrocodilych.github.io/iptv/iptv-img/sun.png
 
 
+#EXTINF:-1 group-title="TVPLUS LLC",Eurosport 1
+https://str2.tvcom.uz/13/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="TVPLUS LLC",Eurosport 2
+https://str5.tvcom.uz/209/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+
+
 #EXTINF:0 group-title="Спорт" tvg-id="2052" tvg-logo="http://epg.one/img2/2052.png" tvg-rec="0",Eurosport 1 UHD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/19432/index.m3u8
 #EXTINF:0 group-title="Спорт" tvg-id="4313" tvg-logo="http://epg.one/img2/4313.png" tvg-rec="0",Eurosport 2 UHD
@@ -32,6 +38,7 @@ https://4.hls.gd/ch2496/mono.m3u8?token=olgasergej.v2_4cmcP1bMtxHdFAJkdD0A-JpV6l
 #EXTINF:0 tvg-id="ch2497" tvg-name="IL: Eurosport 2 HD" tvg-logo="https://hls.gd/images/chIcons/2497.png" tvg-rec="7", IL: Eurosport 2 HD
 #EXTGRP:34. Israel
 https://4.hls.gd/ch2497/mono.m3u8?token=olgasergej.v2_hRJBpNoA9aoJU4-XYd2rCISPbUJZLTx8LuZvsuh2yahI3lCXdH5CojPY8XNocuZeQdanCmSrbBcYezg
+
 
 
 #EXTINF:-1 tvg-name="Eurosport" group-title="Спорт",Eurosport

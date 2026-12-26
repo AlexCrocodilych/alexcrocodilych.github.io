@@ -4,14 +4,16 @@
 
 
 
-#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport
-http://ua.online24.pm/play/15/303F8EB71B9D1C7/video.m3u8
-#EXTINF:0 tvg-name="Eurosport HD" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport HD
-http://ua.online24.pm/play/145/303F8EB71B9D1C7/video.m3u8
-#EXTINF:0 tvg-name="Eurosport 2" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport 2
-http://ua.online24.pm/play/43/303F8EB71B9D1C7/video.m3u8
-#EXTINF:0 tvg-name="Eurosport 2 HD" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport 2 HD
-http://ua.online24.pm/play/361/303F8EB71B9D1C7/video.m3u8
+
+
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport00
+http://88.212.7.11/live/test_eurosport_hd_hevc/playlist.m3u8
+
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport01
+http://88.212.7.11/live/test_eurosport1_hd_hevc/playlist.m3u8
+
+#EXTINF:0 tvg-name="Eurosport" catchup="shift" timeshift="5" catchup-days="5" group-title="Спорт",Eurosport02
+http://88.212.7.11/live/test_eurosport2_hd_hevc/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="vip-sport-1" tvg-logo="https://alexcrocodilych.github.io/iptv/iptv-img/vip-sport.png" group-title="Sports",ViP Sport 101 (1080p)
